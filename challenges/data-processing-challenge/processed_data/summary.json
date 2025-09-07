@@ -1,0 +1,12 @@
+{
+  "totalRecords": 10,
+  "totalSales": 4458,
+  "averageSales": 445.8,
+  "topProduct": "Laptop",
+  "productCounts": {
+    "Laptop": 3,
+    "Mouse": 3,
+    "Keyboard": 2,
+    "Monitor": 2
+  }
+}
